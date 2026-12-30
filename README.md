@@ -1,13 +1,13 @@
-### Edwin Mutua: Odoo developer & functional consultant
+### Half designer, half developer, fully responsible.
 
-I take businesses from discovery to a live Odoo system their staff actually use, and I write the code
-where standard Odoo stops. **Odoo since 2021 · 20 client implementations · Nairobi, remote (UTC+3).**
+I make software for businesses, from the first sketch to the server it runs on. I'm also the one who
+answers when the till stops at 2am.
 
-- **Functional:** Sales, Purchase, Inventory, Accounting, POS (retail & restaurant), CRM, Website. Workshops, process mapping, migration, training, go-live.
-- **Technical:** Python, ORM, OWL, QWeb, PostgreSQL. Custom modules, payment providers, tax-authority e-invoicing, migrations v12 → v19.
-- **Ops:** I run 19 Odoo instances on Docker and PostgreSQL behind an Nginx gateway, with backups and restore drills.
+- **Design:** Figma, design systems, mobile-first UI
+- **Build:** Odoo (Python, OWL), React + TypeScript, Flutter
+- **Run:** Docker, PostgreSQL, Nginx: 19 Odoo instances on servers I look after
 
-**Public work:** [odoo-addons](https://github.com/Edwin-3/odoo-addons), seven Odoo 19 modules from production stores.
-Most client work is private by contract.
+**Public work:** [odoo-addons](https://github.com/Edwin-3/odoo-addons), Odoo 19 modules taken from real shops.
+Most client work stays private, as it should.
 
-[edwinmutua.com](https://edwinmutua.com) · edwin3mutua@gmail.com · open to remote Odoo roles and contracts
+Nairobi, working remote · [edwinmutua.com](https://edwinmutua.com) · edwin3mutua@gmail.com

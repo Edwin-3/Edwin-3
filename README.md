@@ -1,7 +1,6 @@
 ### Half designer, half developer, fully responsible.
 
-I make software for businesses, from the first sketch to the server it runs on. I'm also the one who
-answers when the till stops at 2am.
+I make software for businesses, from the first sketch to the server it runs on.
 
 - **Design:** Figma, design systems, mobile-first UI
 - **Build:** Odoo (Python, OWL), React + TypeScript, Flutter
